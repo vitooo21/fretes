@@ -1,0 +1,14 @@
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\fretes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\fretes.AssemblyInfoInputs.cache
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\fretes.AssemblyInfo.cs
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\fretes.csproj.CoreCompileInputs.cache
+C:\Users\ALUNO\source\repos\fretes\bin\Debug\net10.0\fretes.exe
+C:\Users\ALUNO\source\repos\fretes\bin\Debug\net10.0\fretes.deps.json
+C:\Users\ALUNO\source\repos\fretes\bin\Debug\net10.0\fretes.runtimeconfig.json
+C:\Users\ALUNO\source\repos\fretes\bin\Debug\net10.0\fretes.dll
+C:\Users\ALUNO\source\repos\fretes\bin\Debug\net10.0\fretes.pdb
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\fretes.dll
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\refint\fretes.dll
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\fretes.pdb
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\fretes.genruntimeconfig.cache
+C:\Users\ALUNO\source\repos\fretes\obj\Debug\net10.0\ref\fretes.dll
